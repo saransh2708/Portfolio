@@ -1,0 +1,1254 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    
+    <title>Saransh Gupta | Software Engineer &amp; CS Grad Student</title>
+    <meta name="keywords" content="saransh, saransh gupta, software engineer, computer science, ai, llm, full stack developer">
+    <meta name="description" content="Saransh Gupta | Software Engineer &amp; CS Grad Student at UCR, passionate about AI and full-stack development">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;family=Crimson+Text:ital,wght@0,400;0,600;1,400&amp;display=swap" rel="stylesheet">
+    
+    <style>:root {
+  --primary: #2563eb;
+  --primary-hover: #1d4ed8;
+  --accent: #0ea5e9;
+  --success: #059669;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --bg-primary: #fff;
+  --bg-secondary: #f8fafc;
+  --bg-tertiary: #f1f5f9;
+  --border: #e2e8f0;
+  --border-light: #f1f5f9;
+  --shadow-sm: 0 1px 2px 0 #0000000d;
+  --shadow-md: 0 4px 6px -1px #0000001a, 0 2px 4px -1px #0000000f;
+  --shadow-lg: 0 10px 15px -3px #0000001a, 0 4px 6px -2px #0000000d;
+  --shadow-xl: 0 20px 25px -5px #0000001a, 0 10px 10px -5px #0000000a;
+  --radius: 8px;
+  --radius-lg: 12px;
+  --transition: all .2s cubic-bezier(.4, 0, .2, 1);
+  --font-display: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", "SF Mono", "Monaco", "Cascadia Code", monospace;
+  --max-width: 1200px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--font-display);
+  color: var(--text-primary);
+  background: var(--bg-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+.nav {
+  z-index: 1000;
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--border-light);
+  transition: var(--transition);
+  background: #fffffff2;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+}
+
+.nav-container {
+  max-width: var(--max-width);
+  justify-content: space-between;
+  align-items: center;
+  height: 80px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  display: flex;
+}
+
+.nav-logo {
+  color: var(--text-primary);
+  font-size: 1.25rem;
+  font-weight: 600;
+  font-family: var(--font-mono);
+  text-decoration: none;
+}
+
+.nav-links {
+  gap: 2rem;
+  list-style: none;
+  display: flex;
+}
+
+.nav-link {
+  color: var(--text-secondary);
+  transition: var(--transition);
+  font-size: .95rem;
+  font-weight: 500;
+  text-decoration: none;
+  position: relative;
+}
+
+.nav-link:hover {
+  color: var(--text-primary);
+}
+
+.nav-link:after {
+  content: "";
+  background: var(--primary);
+  width: 0;
+  height: 2px;
+  transition: width .3s;
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+}
+
+.nav-link:hover:after {
+  width: 100%;
+}
+
+.mobile-menu-toggle {
+  color: var(--text-primary);
+  cursor: pointer;
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  display: none;
+}
+
+.mobile-menu {
+  background: var(--bg-primary);
+  border-bottom: 1px solid var(--border);
+  z-index: 999;
+  padding: 1rem;
+  display: none;
+  position: fixed;
+  top: 80px;
+  left: 0;
+  right: 0;
+}
+
+.mobile-menu.active {
+  display: block;
+}
+
+.mobile-menu ul {
+  flex-direction: column;
+  gap: 1rem;
+  list-style: none;
+  display: flex;
+}
+
+.mobile-menu .nav-link {
+  padding: .5rem;
+  font-size: 1rem;
+  display: block;
+}
+
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.hero {
+  background: var(--bg-primary);
+  align-items: center;
+  min-height: 100vh;
+  padding-top: 80px;
+  display: flex;
+}
+
+.hero-content {
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 4rem;
+  display: grid;
+}
+
+.hero-text h1 {
+  color: var(--text-primary);
+  margin-bottom: 1.5rem;
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.hero-text .highlight {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.hero-subtitle {
+  color: var(--text-secondary);
+  margin-bottom: 2rem;
+  font-size: 1.25rem;
+  line-height: 1.6;
+}
+
+.hero-cta {
+  align-items: center;
+  gap: 1.5rem;
+  display: flex;
+}
+
+.btn {
+  border-radius: var(--radius);
+  transition: var(--transition);
+  cursor: pointer;
+  border: none;
+  align-items: center;
+  gap: .5rem;
+  padding: .75rem 1.5rem;
+  font-size: .95rem;
+  font-weight: 500;
+  text-decoration: none;
+  display: inline-flex;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: var(--primary-hover);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-1px);
+}
+
+.btn-outline {
+  color: var(--text-primary);
+  border: 1px solid var(--border);
+  background: none;
+}
+
+.btn-outline:hover {
+  background: var(--bg-secondary);
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.hero-image {
+  justify-content: center;
+  align-items: center;
+  margin-left: 0;
+  display: flex;
+}
+
+.profile-image {
+  border-radius: var(--radius-lg);
+  width: 100%;
+  max-width: 300px;
+  height: 300px;
+  box-shadow: var(--shadow-xl);
+  object-fit: cover;
+}
+
+.section {
+  padding: 6rem 0;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.section-title {
+  color: var(--text-primary);
+  margin-bottom: 1rem;
+  font-size: 2.5rem;
+  font-weight: 700;
+  position: relative;
+}
+
+.section-title:after {
+  content: "";
+  background: linear-gradient(90deg, var(--primary), var(--accent));
+  border-radius: var(--radius);
+  width: 80px;
+  height: 3px;
+  margin: .5rem auto;
+  display: block;
+}
+
+.section-subtitle {
+  color: var(--text-secondary);
+  max-width: 600px;
+  margin: 0 auto;
+  font-size: 1.125rem;
+}
+
+.about {
+  background: var(--bg-primary);
+}
+
+.about-content {
+  flex-direction: column;
+  gap: 3rem;
+  display: flex;
+}
+
+.about-info {
+  background: linear-gradient(135deg, var(--bg-secondary), var(--bg-tertiary));
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  padding: 2rem;
+  display: grid;
+  position: relative;
+  overflow: hidden;
+}
+
+.about-info:before {
+  content: "";
+  background: linear-gradient(90deg, var(--primary), var(--accent));
+  opacity: .5;
+  width: 100%;
+  height: 4px;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.about-info p {
+  color: var(--text-primary);
+  padding-left: 1.5rem;
+  font-family: Crimson Text, serif;
+  font-size: 1.125rem;
+  line-height: 1.8;
+  animation: .6s ease-out forwards fadeInUp;
+  position: relative;
+}
+
+.about-info p:before {
+  content: "→";
+  color: var(--primary);
+  font-weight: bold;
+  position: absolute;
+  left: 0;
+}
+
+.tech-stack {
+  background: var(--bg-primary);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+  padding: 1rem;
+  display: grid;
+}
+
+.tech-item {
+  text-align: center;
+  background: var(--bg-secondary);
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  transition: var(--transition);
+  padding: 1.5rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.tech-item:hover {
+  box-shadow: var(--shadow-lg);
+  border-color: var(--primary);
+  background: linear-gradient(135deg, var(--bg-primary), var(--bg-secondary));
+  transform: translateY(-4px);
+}
+
+.tech-item i {
+  color: var(--primary);
+  transition: var(--transition);
+  margin-bottom: .75rem;
+  font-size: 2.5rem;
+}
+
+.tech-item:hover i {
+  transform: scale(1.1);
+}
+
+.tech-item span {
+  color: var(--text-primary);
+  font-size: .9rem;
+  font-weight: 600;
+  display: block;
+}
+
+.contact-cta {
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.education {
+  background: #0f172a;
+}
+
+.education .section-title {
+  color: #fff;
+}
+
+.education .section-subtitle {
+  color: #94a3b8;
+}
+
+.education-content {
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  display: grid;
+}
+
+.education-item {
+  border-radius: var(--radius-lg);
+  transition: var(--transition);
+  background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+  border: 1px solid #334155;
+  padding: 1.5rem;
+}
+
+.education-item:hover {
+  box-shadow: var(--shadow-md);
+  border-color: var(--primary);
+  transform: translateY(-2px);
+}
+
+.education-item h3 {
+  color: #fff;
+  margin-bottom: .5rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.education-item h4 {
+  color: #94a3b8;
+  margin-bottom: .5rem;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.education-item p {
+  color: #cbd5e1;
+  margin-bottom: .5rem;
+  font-size: .875rem;
+}
+
+.education-item ul {
+  color: #cbd5e1;
+  flex-wrap: wrap;
+  gap: 1rem;
+  font-size: .875rem;
+  list-style: none;
+  display: flex;
+}
+
+.education-item ul li {
+  border-radius: var(--radius);
+  background: #ffffff1a;
+  padding: .25rem .75rem;
+}
+
+.experience {
+  background: #0f172a;
+}
+
+.experience .section-title {
+  color: #fff;
+}
+
+.experience .section-subtitle {
+  color: #94a3b8;
+}
+
+.experience-item {
+  border-radius: var(--radius-lg);
+  transition: var(--transition);
+  background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+  border: 1px solid #334155;
+  grid-template-columns: 200px 1fr;
+  align-items: center;
+  gap: 2rem;
+  margin-bottom: 2rem;
+  padding: 2rem;
+  display: grid;
+}
+
+.experience-item:hover {
+  border-color: var(--primary);
+  transform: translateY(-2px);
+  box-shadow: 0 20px 25px -5px #0000004d, 0 10px 10px -5px #0003;
+}
+
+.experience-left {
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  display: flex;
+}
+
+.experience-date {
+  font-family: var(--font-mono);
+  color: var(--accent);
+  margin-bottom: 1rem;
+  font-size: .875rem;
+  font-weight: 500;
+}
+
+.experience-logo {
+  border-radius: var(--radius);
+  width: 100px;
+  height: 100px;
+  transition: var(--transition);
+  border: 1px solid #475569;
+  overflow: hidden;
+}
+
+.experience-logo img {
+  object-fit: contain;
+  background: #fff;
+  width: 100%;
+  height: 100%;
+}
+
+.experience-item:hover .experience-logo {
+  border-color: var(--primary);
+  transform: scale(1.05);
+}
+
+.experience-content h3 {
+  color: #fff;
+  margin-bottom: .5rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.experience-content h4 {
+  color: #94a3b8;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.experience-content p, .experience-content ul {
+  color: #cbd5e1;
+  line-height: 1.6;
+}
+
+.projects {
+  background: var(--bg-primary);
+  overflow: hidden;
+}
+
+.projects-grid {
+  will-change: transform;
+  gap: 2rem;
+  padding: 1rem 0;
+  animation: 12s linear infinite marquee;
+  display: flex;
+}
+
+.projects-grid:hover {
+  animation-play-state: paused;
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.project-card {
+  background: var(--bg-primary);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  transition: var(--transition);
+  box-shadow: var(--shadow-sm);
+  flex-direction: column;
+  flex: 0 0 350px;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+
+.project-card:hover {
+  box-shadow: var(--shadow-lg);
+  border-color: var(--primary);
+  transform: translateY(-4px)scale(1.02);
+}
+
+.project-header {
+  border-bottom: 1px solid var(--border-light);
+  background: linear-gradient(135deg, var(--bg-secondary), var(--bg-primary));
+  padding: 1.5rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.project-header:before {
+  content: "";
+  background: linear-gradient(90deg, var(--primary), var(--accent));
+  opacity: .3;
+  width: 100%;
+  height: 4px;
+  transition: var(--transition);
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.project-card:hover .project-header:before {
+  opacity: 1;
+}
+
+.project-header h3 {
+  color: var(--text-primary);
+  margin-bottom: .75rem;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.project-tech {
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin-top: .5rem;
+  display: flex;
+}
+
+.tech-tag {
+  background: var(--bg-tertiary);
+  color: var(--text-secondary);
+  border-radius: var(--radius);
+  transition: var(--transition);
+  padding: .25rem .75rem;
+  font-size: .75rem;
+  font-weight: 500;
+}
+
+.tech-tag:hover {
+  background: var(--primary);
+  color: #fff;
+}
+
+.project-body {
+  flex-direction: column;
+  flex-grow: 1;
+  padding: 1.5rem;
+  display: flex;
+}
+
+.project-body p {
+  color: var(--text-secondary);
+  flex-grow: 1;
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+.project-links {
+  gap: 1rem;
+  display: flex;
+}
+
+.project-link {
+  color: var(--primary);
+  transition: var(--transition);
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  align-items: center;
+  gap: .5rem;
+  padding: .5rem 1rem;
+  font-size: .875rem;
+  font-weight: 500;
+  text-decoration: none;
+  display: inline-flex;
+}
+
+.project-link:hover {
+  color: #fff;
+  background: var(--primary);
+  border-color: var(--primary);
+  transform: translateY(-1px);
+}
+
+.contact {
+  text-align: center;
+}
+
+.contact-content {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.contact-text {
+  color: var(--text-secondary);
+  margin-bottom: 2rem;
+  font-size: 1.125rem;
+  line-height: 1.6;
+}
+
+.footer {
+  background: var(--text-primary);
+  color: #fff;
+  text-align: center;
+  padding: 3rem 0;
+}
+
+.footer-content {
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  display: flex;
+}
+
+.footer-links {
+  gap: 2rem;
+  display: flex;
+}
+
+.footer-link {
+  color: #fff;
+  transition: var(--transition);
+  font-size: 1.25rem;
+  text-decoration: none;
+}
+
+.footer-link:hover {
+  color: var(--accent);
+  transform: translateY(-2px);
+}
+
+.footer-text {
+  color: #ffffffb3;
+  font-size: .875rem;
+}
+
+@media (width <= 768px) {
+  .nav-links {
+    display: none;
+  }
+
+  .mobile-menu-toggle {
+    display: block;
+  }
+
+  .hero-content {
+    text-align: center;
+    grid-template-columns: 1fr;
+  }
+
+  .hero-image {
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+    margin-left: 0;
+  }
+
+  .about-info, .education-content {
+    grid-template-columns: 1fr;
+  }
+
+  .experience-item {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .experience-left {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .experience-logo {
+    width: 80px;
+    height: 80px;
+  }
+
+  .projects-grid {
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scroll-behavior: smooth;
+    flex-wrap: nowrap;
+    padding-bottom: 1rem;
+    animation: none;
+    overflow-x: auto;
+  }
+
+  .project-card {
+    scroll-snap-align: start;
+    flex: 0 0 300px;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .container {
+    padding: 0 1rem;
+  }
+
+  .section {
+    padding: 4rem 0;
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: .6s ease-out forwards fadeInUp;
+}
+</style>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="nav" role="navigation">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">Saransh's Portfolio</a>
+            <button class="mobile-menu-toggle" aria-label="Toggle mobile menu">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-links">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+        <div class="mobile-menu">
+            <ul>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>
+                        Hi, I'm <span class="highlight">Saransh</span><br>
+                        Software Engineer &amp; CS Graduate Student
+                    </h1>
+                    <p class="hero-subtitle">
+                        Currently pursuing MS in Computer Science at University of California Riverside.
+                    </p>
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn btn-primary">
+                            <i class="fas fa-code"></i>
+                            View My Work
+                        </a>
+                        <a href="/assets/resume.pdf" class="btn btn-primary" target="_blank">
+                            <i class="fas fa-file-alt"></i>
+                            Resume
+                        </a>
+                        <a href="#contact" class="btn btn-outline">
+                            <i class="fas fa-envelope"></i>
+                            Get In Touch
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="/profile.6ee28169.jpg" alt="Saransh's profile photo" class="profile-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Me</h2>
+                <p class="section-subtitle">
+                    <i>A passionate engineer</i>
+                </p>
+            </div>
+            <div class="about-content">
+                <div class="about-info">
+                    <p>
+    I am a passionate software engineer with a strong focus on designing scalable, high-performance systems and exploring the intersection of AI and large-scale engineering. Through my corporate experience at <strong>Goldman Sachs</strong> and <strong>MathWorks</strong>, I have honed not only my technical skills but also my ability to collaborate across teams, translate business goals into robust solutions, and deliver impactful, production-grade systems in fast-paced environments.
+</p>
+
+<p>
+    I am deeply interested in <strong>AI and Machine Learning Engineering</strong>, with a particular fascination for building efficient and reliable systems that operate at scale. My strong problem-solving background — as a <strong>Candidate Master</strong> on <strong>Codeforces</strong> and an <strong>ICPC Finalist</strong> — reflects my analytical mindset and love for algorithmic thinking. Currently, I am working on building an efficient <strong>C22 feature profile</strong> for time-series data, focusing on optimization and performance.
+</p>
+
+<p>
+    I’m passionate about teaching and mentorship, having served as a <strong>Teaching Assistant</strong> for <em>Design and Analysis of Algorithms</em> at the University of California, Riverside. Outside work, I enjoy <strong>table tennis</strong> and <strong>badminton</strong>, and I strive to maintain a balanced lifestyle that supports creativity and focus. I value collaboration and take pride in fostering positive, team-oriented environments built on empathy and clear communication.
+</p>
+                </div>
+                <div class="tech-stack">
+                    <!-- Languages -->
+                    <div class="tech-item">
+                        <i class="fab fa-code"></i>
+                        <span>C++</span>
+                    </div>
+                    <div class="tech-item">
+                        <i class="fab fa-python"></i>
+                        <span>Python</span>
+                    </div>
+                    <div class="tech-item">
+                        <i class="fas fa-database"></i>
+                        <span>SQL (Advanced)</span>
+                    </div>
+                    <div class="tech-item">
+                        <i class="fab fa-js-square"></i>
+                        <span>JavaScript</span>
+                    </div>
+                    <div class="tech-item">
+                        <i class="fas fa-code"></i>
+                        <span>TypeScript</span>
+                    </div>
+                    <div class="tech-item">
+                        <i class="fas fa-code"></i>
+                        <span>Go</span>
+                    </div>
+                    <div class="tech-item">
+                        <i class="fas fa-code"></i>
+                        <span>Java</span>
+                    </div>
+                
+                    <!-- Frameworks & Tools -->
+                    <div class="tech-item">
+                        <i class="fab fa-react"></i>
+                        <span>React</span>
+                    </div>
+                    <div class="tech-item">
+                        <i class="fab fa-node-js"></i>
+                        <span>Node.js</span>
+                    </div>
+                    <div class="tech-item">
+                        <i class="fab fa-docker"></i>
+                        <span>Docker</span>
+                    </div>
+                    <div class="tech-item">
+                        <i class="fab fa-aws"></i>
+                        <span>AWS</span>
+                    </div>
+                    <div class="tech-item">
+                        <i class="fas fa-project-diagram"></i>
+                        <span>Apache Kafka</span>
+                    </div>
+                    <div class="tech-item">
+                        <i class="fas fa-robot"></i>
+                        <span>LLMs/AI</span>
+                    </div>
+                    <div class="tech-item">
+                        <i class="fas fa-layer-group"></i>
+                        <span>Vector DBs</span>
+                    </div>
+                </div>
+                
+                <div class="contact-cta">
+                    <a href="mailto:saransh.gupta@email.ucr.edu" class="btn btn-primary">
+                        <i class="fas fa-envelope"></i>
+                        Get In Touch
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section experience">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Professional Experience</h2>
+                <p class="section-subtitle">
+                    2+ years of Software Engineering experience
+                </p>
+            </div>
+            
+            <div class="experience-item">
+                <div class="experience-left">
+                    <div class="experience-date">
+                        July 2025 – Sept 2025
+                    </div>
+                    <div class="experience-logo">
+                        <img src="/mathworks.0bd6a5a0.jpeg" alt="Adobe company logo">
+                    </div>
+                </div>
+                <div class="experience-content">
+                    <h3>Mathworks</h3>
+                    <h4>EDG Intern</h4>
+                    <ul>
+        <li>Designed and developed the <strong>Diagnostic Toolbox</strong>, a scalable, extensible platform for internal support teams to collect system diagnostics across diverse customer environments, significantly reducing manual investigation time.</li>
+        <li>Re-architected the <strong>MATLAB Add-On Explorer</strong> by embedding it into the <strong>MATLAB Editor</strong>, streamlining the user workflow and replacing the legacy standalone interface with an integrated, context-aware experience—resulting in a notable increase in add-on discovery and usage.</li>
+        <li>Designed and deployed scalable <strong>RESTful APIs</strong> to fetch live metadata from the <strong>MathWorks Add-On Cloud</strong>, improving UI responsiveness and data freshness by <strong>30%</strong>, while establishing the foundation for cross-surface extensibility across future developer tools.</li>
+    </ul>
+                </div>
+            </div>
+
+            <div class="experience-item">
+                <div class="experience-left">
+                    <div class="experience-date">
+                        July 2022 – July 2024
+                    </div>
+                    <div class="experience-logo">
+                        <img src="/Goldman_Sachs.370e8d89.png" alt="Goldman Sachs company logo">
+                    </div>
+                </div>
+                <div class="experience-content">
+                    <h3>Goldman Sachs</h3>
+                    <h4>Software Development Engineer</h4>
+                    <p>
+                    </p><ul>
+        <li>Led the development of <strong>Credit Review Manager</strong>, shifting from monolithic architecture to microservices, which reduced system latency by <strong>40%</strong> and improved the performance of the credit rating system for counterparties.</li>
+        <li>Developed backend services using <strong>Java Spring Boot</strong>, integrated with the frontend via <strong>RESTful APIs</strong> built in <strong>React</strong> and <strong>TypeScript</strong>, and employed <strong>Mithra ORM</strong> to manage distributed transactions while ensuring <strong>ACID compliance</strong>.</li>
+        <li>Built a central event-based orchestrator using <strong>Java Vert.x</strong> to generate counterparty risk exposure numbers, improving exposure availability from <strong>T+2 to T+1 days</strong>, leveraging <strong>Kafka</strong> for event management and <strong>Apache Ignite</strong> as the database.</li>
+        <li>Utilized <strong>Hugging Face</strong> and <strong>Claude</strong> to implement automated <strong>text-to-SQL conversion</strong>, enabling dynamic data retrieval from database tables, while also mentoring interns through the process to ensure successful implementation.</li>
+    </ul><p></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Projects</h2>
+                <p class="section-subtitle">
+                    AI-powered applications and full-stack solutions
+                </p>
+            </div>
+            
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>NeRF In The Wild</h3>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Computer Vision</span>
+                            <span class="tech-tag">NeRF</span>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <p>
+                            Implemented the methodology from the paper “NeRF in the Wild” by Martin-Brualla et al., focusing on synthesizing 
+                            novel views of real-world scenes from unstructured photo collections. Extended the NeRF framework with scene appearance embeddings and 
+                            transient object modeling to handle varying illumination and dynamic elements, achieving photorealistic novel-view synthesis across diverse datasets.
+                        </p>
+                        <div class="project-links">
+                            <a href="https://github.com/saransh2708/NeRF-W" target="_blank" class="project-link">
+                                <i class="fab fa-github"></i>
+                                Source Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>Medchat</h3>
+                        <div class="project-tech">
+                            <span class="tech-tag">NLP</span>
+                            <span class="tech-tag">LLM</span>
+                            <span class="tech-tag">ML</span>
+                            <span class="tech-tag">React</span>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <p>
+                            Developed MedChat, an intelligent chatbot for symptom-based disease prediction using NLP and machine learning models such as Naive Bayes, Decision Tree, and Neural Networks. The system analyzes user inputs to provide probable diagnoses and supports quick, data-driven medical insights through an intuitive interface.
+                        </p>
+                        <div class="project-links">
+                            <a href="https://github.com/saransh2708/Medchat" target="_blank" class="project-link">
+                                <i class="fab fa-github"></i>
+                                Source Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>SISR</h3>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">REST API</span>
+                            <span class="tech-tag">Spatial DBMS</span>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <p>
+                            Implemented the methodology from the paper "Statistical Inference for Spatial Regionalization" by Guan et al., focusing on optimal 
+                            spatial partitioning for improved regional statistical summaries. The approach models areal data using a spatial process and performs 
+                            inference to identify region groupings that balance spatial dependence and estimation error.
+                        </p>
+                        <div class="project-links">
+                            <a href="https://github.com/saransh2708/SISR" target="_blank" class="project-link">
+                                <i class="fab fa-github"></i>
+                                Source Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>Real-Time Fraud Detection</h3>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Apache Kafka</span>
+                            <span class="tech-tag">Apache Spark</span>
+                            <span class="tech-tag">AWS EC2</span>
+                            <span class="tech-tag">Grafana</span>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <p>
+                            Designed and architected a high-performance fraud detection system using Apache Kafka on AWS EC2 for scalable event streaming and Apache Spark for distributed data processing. 
+                            Developed an ML pipeline with a Random Forest model that achieved 87% recall through advanced feature engineering and hyperparameter tuning. 
+                            Implemented an end-to-end observability stack using Prometheus and Grafana for real-time monitoring, alerting, and visualization of key metrics, ensuring reliability and operational efficiency.
+                        </p>
+                        <div class="project-links">
+                            <a href="https://github.com/saransh2708" target="_blank" class="project-link">
+                                <i class="fab fa-github"></i>
+                                Source Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section education">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Education</h2>
+            </div>
+            <div class="education-content">
+                <div class="education-item">
+                    <h3>University of California Riverside</h3>
+                    <h4>Master of Science in Computer Science</h4>
+                    <p>Riverside, CA, USA | Sept 2024 – March 2026 | GPA: 3.93/4.0</p>
+                    <ul>
+                        <li>AI</li>
+                        <li>Advanced Computer Vision</li>
+                        <li>Big Data Analytics</li>
+                        <li>Spatial Computing</li>
+                        <li>GPU and Parallel Algorithms</li>
+                    </ul>
+                </div>
+                <div class="education-item">
+                    <h3>National Institute of Technology, Jalandhar</h3>
+                    <h4>Bachelor of Engineering in Computer Science</h4>
+                    <p>Jalandhar, Punjab, India | Aug 2018 – June 2022 | GPA: 3.6/4.0</p>
+                    <ul>
+                        <li>Machine Learning</li>
+                        <li>Database Management Systems</li>
+                        <li>Design and Analysis of Algorithms</li>
+                        <li>Natural Language Processing</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Let's Work Together</h2>
+            </div>
+            <div class="contact-content">
+                <p class="contact-text">
+                    I'm always interested in discussing new opportunities, innovative projects, 
+                    or potential collaborations. Whether you're looking to build something 
+                    amazing or just want to connect, I'd love to hear from you.
+                </p>
+                <a href="mailto:saransh.gupta@email.ucr.edu" class="btn btn-primary">
+                    <i class="fas fa-envelope"></i>
+                    Start a Conversation
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-links">
+                    <a href="https://github.com/saransh2708" target="_blank" class="footer-link">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/saransh2708/" target="_blank" class="footer-link">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="mailto:saransh.gupta@email.ucr.edu" class="footer-link">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="https://codeforces.com/profile/saranshgupta1999" target="_blank" class="footer-link">
+                        <i class="fas fa-code"></i>
+                    </a>
+                </div>
+                <a href="#home" class="footer-link" aria-label="Back to top">
+                    <i class="fas fa-arrow-up"></i>
+                </a>
+            </div>
+            <p class="footer-text">
+                © 2025 Saransh Gupta. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+    <script>// Mobile menu toggle
+const mobileMenuToggle = document.querySelector('.mobile-menu-toggle');
+const mobileMenu = document.querySelector('.mobile-menu');
+mobileMenuToggle.addEventListener('click', ()=>{
+    mobileMenu.classList.toggle('active');
+    const isOpen = mobileMenu.classList.contains('active');
+    mobileMenuToggle.innerHTML = `<i class="fas ${isOpen ? 'fa-times' : 'fa-bars'}"></i>`;
+});
+// Close mobile menu when a link is clicked
+document.querySelectorAll('.mobile-menu .nav-link').forEach((link)=>{
+    link.addEventListener('click', ()=>{
+        mobileMenu.classList.remove('active');
+        mobileMenuToggle.innerHTML = `<i class="fas fa-bars"></i>`;
+    });
+});
+
+</script>
+
+<script src="/Portfolio.59712999.js"></script></body></html>
